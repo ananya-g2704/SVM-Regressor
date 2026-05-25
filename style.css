@@ -1,0 +1,174 @@
+/* =========================================
+   MAIN BACKGROUND
+========================================= */
+.stApp {
+    background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+.main-title {
+    text-align: center;
+    color: #f8fafc;
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   SUBTITLE
+========================================= */
+.subtitle {
+    text-align: center;
+    color: #cbd5e1;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   LABELS
+========================================= */
+label {
+    color: #f1f5f9 !important;
+    font-weight: 600 !important;
+}
+
+
+/* =========================================
+   INPUT FIELDS
+========================================= */
+.stNumberInput input,
+.stTextInput input,
+.stTextArea textarea {
+    background-color: #1e293b !important;
+    color: white !important;
+    border: 2px solid #475569 !important;
+    border-radius: 10px !important;
+}
+
+
+/* =========================================
+   SLIDERS
+========================================= */
+.stSlider {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+
+/* =========================================
+   SELECT BOX
+========================================= */
+.stSelectbox div[data-baseweb="select"] {
+    background-color: #1e293b !important;
+    color: white !important;
+    border-radius: 10px !important;
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+.stButton > button {
+    width: 100%;
+    background: linear-gradient(90deg, #2563eb, #3b82f6);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 12px;
+    border: none;
+    padding: 12px;
+    transition: all 0.3s ease;
+}
+
+
+/* =========================================
+   BUTTON HOVER
+========================================= */
+.stButton > button:hover {
+    background: linear-gradient(90deg, #1d4ed8, #2563eb);
+    transform: scale(1.02);
+}
+
+
+/* =========================================
+   SUCCESS BOX
+========================================= */
+.success-box {
+    background: linear-gradient(135deg, #16a34a, #22c55e);
+    color: white;
+    padding: 20px;
+    border-radius: 14px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 25px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+
+/* =========================================
+   ERROR / WARNING BOX
+========================================= */
+.error-box {
+    background: linear-gradient(135deg, #dc2626, #ef4444);
+    color: white;
+    padding: 20px;
+    border-radius: 14px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 25px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+section[data-testid="stSidebar"] {
+    background-color: #0f172a;
+}
+
+
+/* =========================================
+   METRIC CARDS
+========================================= */
+[data-testid="metric-container"] {
+    background-color: #1e293b;
+    border: 1px solid #475569;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+
+/* =========================================
+   DATAFRAME
+========================================= */
+[data-testid="stDataFrame"] {
+    background-color: white;
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #475569;
+    border-radius: 10px;
+}
